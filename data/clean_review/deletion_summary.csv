@@ -1,0 +1,6 @@
+table_name,original_rows,deleted_rows,remaining_rows
+customers,99441,0,99441
+orders,99441,1382,98059
+order_items,112650,3202,109448
+products,32951,615,32336
+category_translation,71,0,71

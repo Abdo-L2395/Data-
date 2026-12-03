@@ -1,0 +1,160 @@
+2026-11-18 17:05:38,542 | INFO | STARTED | olist_customers_dataset.csv | Batch: a1e3f945-ddbf-4978-a51c-a78edbfa03de
+2026-11-18 17:05:41,304 | INFO | SUCCESS | olist_customers_dataset.csv | Read: 99441 | Loaded: 99441
+2026-11-18 17:07:57,349 | INFO | INGESTION PIPELINE STARTED
+2026-11-18 17:07:57,491 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-11-18 17:07:57,668 | INFO | STARTED | olist_orders_dataset.csv | Batch: a9844fd3-eece-4d4b-883d-724e58577396
+2026-11-18 17:08:01,633 | INFO | SUCCESS | olist_orders_dataset.csv | Read: 99441 | Loaded: 99441
+2026-11-18 17:08:01,789 | INFO | STARTED | olist_order_items_dataset.csv | Batch: fe243d9c-347d-4e10-8c39-0dca3f1f4f42
+2026-11-18 17:08:06,200 | INFO | SUCCESS | olist_order_items_dataset.csv | Read: 112650 | Loaded: 112650
+2026-11-18 17:08:06,236 | INFO | STARTED | olist_products_dataset.csv | Batch: 8e129a73-c4e1-407e-9f32-491bfefe98f6
+2026-11-18 17:08:07,485 | INFO | SUCCESS | olist_products_dataset.csv | Read: 32951 | Loaded: 32951
+2026-11-18 17:08:07,497 | INFO | STARTED | product_category_name_translation.csv | Batch: ff8e68d5-8897-4f7e-9a30-3103b1fa534c
+2026-11-18 17:08:07,510 | INFO | SUCCESS | product_category_name_translation.csv | Read: 71 | Loaded: 71
+2026-11-18 17:08:07,511 | INFO | INGESTION PIPELINE COMPLETED
+2026-11-18 16:13:14,933 | INFO | INGESTION PIPELINE STARTED
+2026-11-18 16:13:15,040 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-11-18 16:13:15,195 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-11-18 16:13:15,345 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-11-18 16:13:15,369 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-11-18 16:13:15,375 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-11-18 16:13:15,376 | INFO | INGESTION PIPELINE COMPLETED
+2026-11-18 18:03:14,567 | INFO | INGESTION PIPELINE STARTED
+2026-11-18 18:03:14,800 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-11-18 18:03:15,113 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-11-18 18:03:15,387 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-11-18 18:03:15,451 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-11-18 18:03:15,459 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-11-18 18:03:15,460 | INFO | INGESTION PIPELINE COMPLETED
+2026-11-22 19:45:43,904 | INFO | INGESTION PIPELINE STARTED
+2026-11-22 19:45:44,172 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-11-22 19:45:44,751 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-11-22 19:45:45,164 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-11-22 19:45:45,261 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-11-22 19:45:45,296 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-11-22 19:45:45,297 | INFO | INGESTION PIPELINE COMPLETED
+2026-11-23 18:11:42,606 | INFO | INGESTION PIPELINE STARTED
+2026-11-23 18:11:42,968 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-11-23 18:11:43,356 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-11-23 18:11:43,621 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-11-23 18:11:43,676 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-11-23 18:11:43,699 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-11-23 18:11:43,699 | INFO | INGESTION PIPELINE COMPLETED
+2026-11-23 23:49:24,976 | INFO | INGESTION PIPELINE STARTED
+2026-11-23 23:49:25,175 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-11-23 23:49:25,454 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-11-23 23:49:25,739 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-11-23 23:49:25,799 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-11-23 23:49:25,825 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-11-23 23:49:25,826 | INFO | INGESTION PIPELINE COMPLETED
+2026-11-25 11:08:46,541 | INFO | INGESTION PIPELINE STARTED
+2026-11-25 11:08:46,806 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-11-25 11:08:47,158 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-11-25 11:08:47,488 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-11-25 11:08:47,545 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-11-25 11:08:47,567 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-11-25 11:08:47,568 | INFO | INGESTION PIPELINE COMPLETED
+2026-11-28 19:50:31,604 | INFO | INGESTION PIPELINE STARTED
+2026-11-28 19:50:31,738 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-11-28 19:50:31,937 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-11-28 19:50:32,108 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-11-28 19:50:32,141 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-11-28 19:50:32,147 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-11-28 19:50:32,148 | INFO | INGESTION PIPELINE COMPLETED
+2026-11-29 05:00:08,688 | INFO | INGESTION PIPELINE STARTED
+2026-11-29 05:00:09,879 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-11-29 05:00:11,938 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-11-29 05:00:14,266 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-11-29 05:00:14,363 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-11-29 05:00:14,391 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-11-29 05:00:14,392 | INFO | INGESTION PIPELINE COMPLETED
+2026-11-30 18:35:26,849 | INFO | INGESTION PIPELINE STARTED
+2026-11-30 18:35:27,059 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-11-30 18:35:27,362 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-11-30 18:35:27,619 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-11-30 18:35:27,681 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-11-30 18:35:27,699 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-11-30 18:35:27,701 | INFO | INGESTION PIPELINE COMPLETED
+2026-12-01 05:14:44,654 | INFO | INGESTION PIPELINE STARTED
+2026-12-01 05:14:44,913 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-12-01 05:14:45,568 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-12-01 05:14:45,884 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-12-01 05:14:45,950 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-12-01 05:14:45,971 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-12-01 05:14:45,972 | INFO | INGESTION PIPELINE COMPLETED
+2026-12-01 12:21:29,475 | INFO | INGESTION PIPELINE STARTED
+2026-12-01 12:21:29,935 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-12-01 12:21:30,503 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-12-01 12:21:30,982 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-12-01 12:21:31,101 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-12-01 12:21:31,131 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-12-01 12:21:31,132 | INFO | INGESTION PIPELINE COMPLETED
+2026-12-01 12:37:24,380 | INFO | INGESTION PIPELINE STARTED
+2026-12-01 12:37:24,575 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-12-01 12:37:24,851 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-12-01 12:37:25,097 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-12-01 12:37:25,157 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-12-01 12:37:25,180 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-12-01 12:37:25,182 | INFO | INGESTION PIPELINE COMPLETED
+2026-12-01 12:39:58,629 | INFO | INGESTION PIPELINE STARTED
+2026-12-01 12:39:58,731 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-12-01 12:39:58,884 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-12-01 12:39:59,022 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-12-01 12:39:59,049 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-12-01 12:39:59,055 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-12-01 12:39:59,055 | INFO | INGESTION PIPELINE COMPLETED
+2026-12-01 19:08:12,156 | INFO | INGESTION PIPELINE STARTED
+2026-12-01 19:08:12,510 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-12-01 19:08:13,107 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-12-01 19:08:13,470 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-12-01 19:08:13,551 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-12-01 19:08:13,578 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-12-01 19:08:13,579 | INFO | INGESTION PIPELINE COMPLETED
+2026-12-02 00:12:02,741 | INFO | INGESTION PIPELINE STARTED
+2026-12-02 00:12:09,069 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-12-02 00:12:11,312 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-12-02 00:12:11,862 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-12-02 00:12:11,951 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-12-02 00:12:11,960 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-12-02 00:12:11,961 | INFO | INGESTION PIPELINE COMPLETED
+2026-12-02 00:50:49,783 | INFO | INGESTION PIPELINE STARTED
+2026-12-02 00:50:49,973 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-12-02 00:50:50,291 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-12-02 00:50:50,518 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-12-02 00:50:50,562 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-12-02 00:50:50,568 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-12-02 00:50:50,569 | INFO | INGESTION PIPELINE COMPLETED
+2026-12-02 01:20:49,561 | INFO | INGESTION PIPELINE STARTED
+2026-12-02 01:20:49,731 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-12-02 01:20:49,991 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-12-02 01:20:50,219 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-12-02 01:20:50,263 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-12-02 01:20:50,268 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-12-02 01:20:50,269 | INFO | INGESTION PIPELINE COMPLETED
+2026-12-02 13:22:08,376 | INFO | INGESTION PIPELINE STARTED
+2026-12-02 13:22:08,656 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-12-02 13:22:09,167 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-12-02 13:22:09,569 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-12-02 13:22:09,624 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-12-02 13:22:09,642 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-12-02 13:22:09,643 | INFO | INGESTION PIPELINE COMPLETED
+2026-12-02 13:27:17,927 | INFO | INGESTION PIPELINE STARTED
+2026-12-02 13:27:18,494 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-12-02 13:27:19,223 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-12-02 13:27:19,999 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-12-02 13:27:20,199 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-12-02 13:27:20,209 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-12-02 13:27:20,211 | INFO | INGESTION PIPELINE COMPLETED
+2026-12-03 19:22:19,662 | INFO | INGESTION PIPELINE STARTED
+2026-12-03 19:22:20,317 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-12-03 19:22:21,052 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-12-03 19:22:21,490 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-12-03 19:22:21,565 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-12-03 19:22:21,590 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-12-03 19:22:21,591 | INFO | INGESTION PIPELINE COMPLETED
+2026-12-03 19:23:02,910 | INFO | INGESTION PIPELINE STARTED
+2026-12-03 19:23:03,093 | INFO | SKIPPED | olist_customers_dataset.csv | This exact file version was already loaded.
+2026-12-03 19:23:03,363 | INFO | SKIPPED | olist_orders_dataset.csv | This exact file version was already loaded.
+2026-12-03 19:23:03,544 | INFO | SKIPPED | olist_order_items_dataset.csv | This exact file version was already loaded.
+2026-12-03 19:23:03,573 | INFO | SKIPPED | olist_products_dataset.csv | This exact file version was already loaded.
+2026-12-03 19:23:03,579 | INFO | SKIPPED | product_category_name_translation.csv | This exact file version was already loaded.
+2026-12-03 19:23:03,580 | INFO | INGESTION PIPELINE COMPLETED

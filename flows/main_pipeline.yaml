@@ -1,0 +1,91 @@
+
+id: ecommerce_order_delivery_pipeline
+namespace: company.team
+
+description: "End-to-end Olist E-Commerce Order and Delivery Analytics Pipeline"
+
+tasks:
+  - id: ingestion
+    type: io.kestra.plugin.scripts.python.Commands
+    containerImage: e-commerce-order-delivery-ingestion
+    env:
+      DB_HOST: postgres
+      DB_PORT: "5432"
+      DB_NAME: ecommerce_db
+      DB_USER: ecommerce_user
+      DB_PASSWORD: ecommerce123
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+      networkMode: e-commerce-order-delivery_default
+      volumes:
+        - /mnt/c/Users/samsu/Desktop/Project/E-Commerce-Order-Delivery:/app
+    commands:
+      - python /app/scripts/ingestion.py
+
+  - id: filtered_cleaning
+    type: io.kestra.plugin.scripts.python.Commands
+    containerImage: e-commerce-order-delivery-ingestion
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+      networkMode: e-commerce-order-delivery_default
+      volumes:
+        - /mnt/c/Users/samsu/Desktop/Project/E-Commerce-Order-Delivery:/app
+    commands:
+      - python /app/scripts/run_filtered_cleaning.py
+
+  - id: validate_clean_data
+    type: io.kestra.plugin.scripts.python.Commands
+    containerImage: e-commerce-order-delivery-ingestion
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+      networkMode: e-commerce-order-delivery_default
+      volumes:
+        - /mnt/c/Users/samsu/Desktop/Project/E-Commerce-Order-Delivery:/app
+    commands:
+      - python /app/scripts/validate_clean_review.py
+
+  - id: postgres_loading
+    type: io.kestra.plugin.scripts.python.Commands
+    containerImage: e-commerce-order-delivery-ingestion
+    env:
+      DB_HOST: postgres
+      DB_PORT: "5432"
+      DB_NAME: ecommerce_db
+      DB_USER: ecommerce_user
+      DB_PASSWORD: ecommerce123
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+      networkMode: e-commerce-order-delivery_default
+      volumes:
+        - /mnt/c/Users/samsu/Desktop/Project/E-Commerce-Order-Delivery:/app
+    commands:
+      - python /app/scripts/clean_loader.py --replace --confirm-replace
+
+  - id: sql_quality_checks
+    type: io.kestra.plugin.scripts.python.Commands
+    containerImage: e-commerce-order-delivery-ingestion
+    env:
+      DB_HOST: postgres
+      DB_PORT: "5432"
+      DB_NAME: ecommerce_db
+      DB_USER: ecommerce_user
+      DB_PASSWORD: ecommerce123
+    taskRunner:
+      type: io.kestra.plugin.scripts.runner.docker.Docker
+      pullPolicy: NEVER
+      networkMode: e-commerce-order-delivery_default
+      volumes:
+        - /mnt/c/Users/samsu/Desktop/Project/E-Commerce-Order-Delivery:/app
+    commands:
+      - python /app/scripts/post_load_validation.py
+
+triggers:
+  - id: daily_pipeline_schedule
+    type: io.kestra.plugin.core.trigger.Schedule
+    cron: "0 2 * * *"
+    timezone: Africa/Cairo
+    allowConcurrent: false
